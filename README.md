@@ -48,6 +48,7 @@
 | 40 | habit-tracker | 生活管理 | 习惯打卡、连续天数、完成率 |
 | 41 | makefile-generator | 开发工具 | C/C++ Makefile 自动生成 |
 | 42 | gitignore-generator | 开发工具 | .gitignore 文件自动生成 |
+| 43 | code-line-counter | 开发工具 | 按语言统计代码行/注释行/空行与注释率 |
 
 ## 使用方式
 

@@ -29,6 +29,7 @@ CATEGORY_MAP = {
     "markdown-formatter": "文档工具",
     "json-formatter": "数据工具",
     "gitignore-generator": "开发工具",
+    "code-line-counter": "开发工具",
 }
 
 # 技能图标（emoji）
@@ -46,6 +47,7 @@ ICON_MAP = {
     "markdown-formatter": "📄",
     "json-formatter": "🔗",
     "gitignore-generator": "🙈",
+    "code-line-counter": "📊",
 }
 
 CATEGORY_COLORS = {
