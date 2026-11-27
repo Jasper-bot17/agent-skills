@@ -49,6 +49,7 @@
 | 41 | makefile-generator | 开发工具 | C/C++ Makefile 自动生成 |
 | 42 | gitignore-generator | 开发工具 | .gitignore 文件自动生成 |
 | 43 | code-line-counter | 开发工具 | 按语言统计代码行/注释行/空行与注释率 |
+| 44 | license-generator | 开发工具 | MIT/BSD/Apache/GPL 等开源 LICENSE 文件生成 |
 
 ## 使用方式
 
